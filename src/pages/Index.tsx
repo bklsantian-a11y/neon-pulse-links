@@ -1,5 +1,5 @@
-import instagramArt from "@/assets/instagram-card.jpg";
-import telegramArt from "@/assets/telegram-card.jpg";
+import instagramArt from "@/assets/instagram-banner.jpg";
+import telegramArt from "@/assets/telegram-banner.jpg";
 
 const Index = () => {
   return (
@@ -28,18 +28,21 @@ const Index = () => {
                 rel="noopener noreferrer"
                 className="group block"
               >
-                <div className="relative rounded-2xl overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-pink-500/40">
-                  <div className="absolute inset-0 bg-gradient-to-r from-pink-500/30 to-red-500/30 opacity-0 group-hover:opacity-100 transition-opacity blur-2xl" />
-                  <div className="relative">
-                    <div className="relative h-40 overflow-hidden rounded-t-2xl">
+                <div className="relative bg-gradient-to-r from-pink-500/5 to-red-500/5 backdrop-blur-sm rounded-2xl p-4 transition-all duration-300 hover:scale-[1.01] hover:shadow-xl hover:shadow-pink-500/20 border border-pink-500/10">
+                  <div className="absolute inset-0 bg-gradient-to-r from-pink-500/10 to-red-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
+                  
+                  <div className="relative flex flex-col sm:flex-row items-center gap-4">
+                    {/* Image Banner */}
+                    <div className="w-full sm:w-48 h-24 rounded-xl overflow-hidden shrink-0">
                       <img 
                         src={instagramArt} 
                         alt="Instagram" 
                         className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent" />
                     </div>
-                    <div className="relative bg-zinc-900/95 backdrop-blur-md rounded-b-2xl p-5 border-t border-pink-500/20">
+                    
+                    {/* Text Content */}
+                    <div className="flex-1 text-center sm:text-left">
                       <p className="text-white font-bold text-sm tracking-wide uppercase">
                         MEU CANAL NO INSTAGRAM
                       </p>
@@ -58,18 +61,21 @@ const Index = () => {
                 rel="noopener noreferrer"
                 className="group block"
               >
-                <div className="relative rounded-2xl overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/40">
-                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/30 to-cyan-500/30 opacity-0 group-hover:opacity-100 transition-opacity blur-2xl" />
-                  <div className="relative">
-                    <div className="relative h-40 overflow-hidden rounded-t-2xl">
+                <div className="relative bg-gradient-to-r from-blue-500/5 to-cyan-500/5 backdrop-blur-sm rounded-2xl p-4 transition-all duration-300 hover:scale-[1.01] hover:shadow-xl hover:shadow-blue-500/20 border border-blue-500/10">
+                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-cyan-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
+                  
+                  <div className="relative flex flex-col sm:flex-row items-center gap-4">
+                    {/* Image Banner */}
+                    <div className="w-full sm:w-48 h-24 rounded-xl overflow-hidden shrink-0">
                       <img 
                         src={telegramArt} 
                         alt="Telegram" 
                         className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent" />
                     </div>
-                    <div className="relative bg-zinc-900/95 backdrop-blur-md rounded-b-2xl p-5 border-t border-blue-500/20">
+                    
+                    {/* Text Content */}
+                    <div className="flex-1 text-center sm:text-left">
                       <p className="text-white font-bold text-sm tracking-wide uppercase">
                         MEU TELEGRAM
                       </p>
