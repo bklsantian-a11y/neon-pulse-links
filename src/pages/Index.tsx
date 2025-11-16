@@ -1,4 +1,5 @@
-import { Instagram, Send } from "lucide-react";
+import instagramArt from "@/assets/instagram-card.jpg";
+import telegramArt from "@/assets/telegram-card.jpg";
 
 const Index = () => {
   return (
@@ -27,21 +28,24 @@ const Index = () => {
                 rel="noopener noreferrer"
                 className="group block"
               >
-                <div className="relative bg-gradient-to-r from-pink-500/10 to-red-500/10 backdrop-blur-sm rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-pink-500/25">
-                  <div className="absolute inset-0 bg-gradient-to-r from-pink-500/20 to-red-500/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur-xl" />
-                  <div className="relative bg-zinc-900/90 backdrop-blur-md rounded-2xl p-5 border border-pink-500/30">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-gradient-to-br from-pink-500 to-red-600 p-3 rounded-xl shrink-0">
-                        <Instagram className="w-7 h-7 text-white" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="text-white font-bold text-sm tracking-wide uppercase">
-                          MEU CANAL NO INSTAGRAM
-                        </p>
-                        <p className="text-gray-400 text-xs mt-1">
-                          Conteúdo exclusivo e atualizações
-                        </p>
-                      </div>
+                <div className="relative rounded-2xl overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-pink-500/40">
+                  <div className="absolute inset-0 bg-gradient-to-r from-pink-500/30 to-red-500/30 opacity-0 group-hover:opacity-100 transition-opacity blur-2xl" />
+                  <div className="relative">
+                    <div className="relative h-40 overflow-hidden rounded-t-2xl">
+                      <img 
+                        src={instagramArt} 
+                        alt="Instagram" 
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent" />
+                    </div>
+                    <div className="relative bg-zinc-900/95 backdrop-blur-md rounded-b-2xl p-5 border-t border-pink-500/20">
+                      <p className="text-white font-bold text-sm tracking-wide uppercase">
+                        MEU CANAL NO INSTAGRAM
+                      </p>
+                      <p className="text-gray-400 text-xs mt-1">
+                        Conteúdo exclusivo e atualizações
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -54,21 +58,24 @@ const Index = () => {
                 rel="noopener noreferrer"
                 className="group block"
               >
-                <div className="relative bg-gradient-to-r from-blue-500/10 to-cyan-500/10 backdrop-blur-sm rounded-2xl p-[1px] transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/25">
-                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-cyan-500/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur-xl" />
-                  <div className="relative bg-zinc-900/90 backdrop-blur-md rounded-2xl p-5 border border-blue-500/30">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-gradient-to-br from-blue-500 to-cyan-600 p-3 rounded-xl shrink-0">
-                        <Send className="w-7 h-7 text-white" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="text-white font-bold text-sm tracking-wide uppercase">
-                          MEU TELEGRAM
-                        </p>
-                        <p className="text-gray-400 text-xs mt-1">
-                          Acesso direto e mensagens instantâneas
-                        </p>
-                      </div>
+                <div className="relative rounded-2xl overflow-hidden transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/40">
+                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/30 to-cyan-500/30 opacity-0 group-hover:opacity-100 transition-opacity blur-2xl" />
+                  <div className="relative">
+                    <div className="relative h-40 overflow-hidden rounded-t-2xl">
+                      <img 
+                        src={telegramArt} 
+                        alt="Telegram" 
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent" />
+                    </div>
+                    <div className="relative bg-zinc-900/95 backdrop-blur-md rounded-b-2xl p-5 border-t border-blue-500/20">
+                      <p className="text-white font-bold text-sm tracking-wide uppercase">
+                        MEU TELEGRAM
+                      </p>
+                      <p className="text-gray-400 text-xs mt-1">
+                        Acesso direto e mensagens instantâneas
+                      </p>
                     </div>
                   </div>
                 </div>
