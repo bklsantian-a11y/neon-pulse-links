@@ -55,8 +55,12 @@ const Index = () => {
                     
                     {/* Text */}
                     <div className="flex-1">
-                      <p className="text-white font-bold text-sm tracking-wide uppercase drop-shadow-lg">
+                      <p className="text-white font-bold text-sm tracking-wide uppercase drop-shadow-lg flex items-center gap-2">
                         MEU CANAL NO INSTAGRAM
+                        <span className="text-2xl" style={{ 
+                          filter: 'drop-shadow(2px 2px 4px rgba(0,0,0,0.8)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.3))',
+                          textShadow: '3px 3px 6px rgba(0,0,0,0.9), -1px -1px 2px rgba(255,255,255,0.3)'
+                        }}>😈🔥</span>
                       </p>
                       <p className="text-gray-200 text-xs mt-1 drop-shadow-md">
                         Conteúdo exclusivo e atualizações
@@ -99,8 +103,12 @@ const Index = () => {
                     
                     {/* Text */}
                     <div className="flex-1">
-                      <p className="text-white font-bold text-sm tracking-wide uppercase drop-shadow-lg">
+                      <p className="text-white font-bold text-sm tracking-wide uppercase drop-shadow-lg flex items-center gap-2">
                         MEU TELEGRAM
+                        <span className="text-2xl" style={{ 
+                          filter: 'drop-shadow(2px 2px 4px rgba(0,0,0,0.8)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.3))',
+                          textShadow: '3px 3px 6px rgba(0,0,0,0.9), -1px -1px 2px rgba(255,255,255,0.3)'
+                        }}>🔥💬</span>
                       </p>
                       <p className="text-gray-200 text-xs mt-1 drop-shadow-md">
                         Acesso direto e mensagens instantâneas
