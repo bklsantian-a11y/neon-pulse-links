@@ -60,7 +60,7 @@ const Index = () => {
                         <span className="text-2xl" style={{ 
                           filter: 'drop-shadow(2px 2px 4px rgba(0,0,0,0.8)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.3))',
                           textShadow: '3px 3px 6px rgba(0,0,0,0.9), -1px -1px 2px rgba(255,255,255,0.3)'
-                        }}>😈🔥</span>
+                        }}>🔥💬</span>
                       </p>
                       <p className="text-gray-200 text-xs mt-1 drop-shadow-md">
                         Conteúdo exclusivo e atualizações
@@ -108,7 +108,7 @@ const Index = () => {
                         <span className="text-2xl" style={{ 
                           filter: 'drop-shadow(2px 2px 4px rgba(0,0,0,0.8)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.3))',
                           textShadow: '3px 3px 6px rgba(0,0,0,0.9), -1px -1px 2px rgba(255,255,255,0.3)'
-                        }}>🔥💬</span>
+                        }}>😈🔥</span>
                       </p>
                       <p className="text-gray-200 text-xs mt-1 drop-shadow-md">
                         Acesso direto e mensagens instantâneas
